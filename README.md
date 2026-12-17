@@ -1,43 +1,17 @@
 
-# Hey there! 👋 I'm Siddharth Gupta
+# 👋 Hello, I'm Siddhesh Date!
 
-### 🎓 Data Science Student | Aspiring Data Scientist
+### 🎓 Data Science Student | Tech Enthusiast
 
-Welcome to my GitHub profile!
+I'm currently pursuing TYBSC Data Science.
 
-I'm a student passionate about technology, programming,
-data analytics, and artificial intelligence.
+💻 Interested in Data Science, Programming,
+Artificial Intelligence and Data Analytics.
 
-### 👨‍💻 About Me
-- 🎓 Studying TYBSC Data Science
-- 🐍 Learning Python
-- ☕ Working with Java
-- 📊 Exploring Power BI and Data Analytics
-- 🤖 Interested in AI and Machine Learning
+🌱 Currently learning Python, Java, SQL
+and Power BI.
 
-### 🛠️ Technical Skills
-- Python
-- Java
-- SQL
-- Power BI
-- Pandas
-- NumPy
-- Git & GitHub
+🚀 I enjoy building projects and exploring
+new technologies.
 
-### 🚀 My Projects
-- RetainIQ – Customer Churn Prediction
-- Adversarial Guard – AI Security
-- Indian Tourism Analysis – Power BI
-- Online Ticket Booking System – Java
-
-### 🎯 My Goals
-- Build real-world projects
-- Improve programming skills
-- Explore Machine Learning
-- Contribute to open source
-
-### 🤝 Connect With Me
-- GitHub: https://github.com/siddheshdate1503
-
----
-⭐ Thanks for visiting my profile!
+⭐ Welcome to my GitHub profile!
