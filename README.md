@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**siddheshdate1503/siddheshdate1503** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there! 👋 I'm Siddharth Gupta
 
-Here are some ideas to get you started:
+### 🎓 Data Science Student | Aspiring Data Scientist
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a student passionate about technology, programming,
+data analytics, and artificial intelligence.
+
+### 👨‍💻 About Me
+- 🎓 Studying TYBSC Data Science
+- 🐍 Learning Python
+- ☕ Working with Java
+- 📊 Exploring Power BI and Data Analytics
+- 🤖 Interested in AI and Machine Learning
+
+### 🛠️ Technical Skills
+- Python
+- Java
+- SQL
+- Power BI
+- Pandas
+- NumPy
+- Git & GitHub
+
+### 🚀 My Projects
+- RetainIQ – Customer Churn Prediction
+- Adversarial Guard – AI Security
+- Indian Tourism Analysis – Power BI
+- Online Ticket Booking System – Java
+
+### 🎯 My Goals
+- Build real-world projects
+- Improve programming skills
+- Explore Machine Learning
+- Contribute to open source
+
+### 🤝 Connect With Me
+- GitHub: https://github.com/siddheshdate1503
+
+---
+⭐ Thanks for visiting my profile!
