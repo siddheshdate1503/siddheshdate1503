@@ -1,99 +1,116 @@
 
-# 👋 Hey, I'm Siddhesh Date!
+<div align="center">
 
-### 🎓 Data Science Student | Aspiring Data Scientist
+# 👋 HEY, I'M SIDDHESH DATE
 
-Welcome to my GitHub profile! 🚀
+### 🎓 DATA SCIENCE STUDENT | TECH ENTHUSIAST
 
-I'm a passionate Data Science student interested in technology,
-programming, data analytics and artificial intelligence.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Aspiring+Data+Scientist;Python+%7C+Java+%7C+SQL;Exploring+AI+%26+Machine+Learning;Turning+Data+Into+Insights" />
 
----
+<br/>
 
-### 👨‍💻 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-SiddheshDate-181717?style=for-the-badge&logo=github)](https://github.com/siddheshdate1503)
 
-- 🎓 Pursuing TYBSC Data Science
-- 🐍 Learning Python Programming
-- ☕ Exploring Java Development
-- 📊 Interested in Data Analytics and Visualization
-- 🤖 Exploring Artificial Intelligence & Machine Learning
-- 🔍 Love solving problems and exploring new technologies
-- 🌱 Always learning something new!
+</div>
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 🌟 ABOUT ME
 
-**Programming Languages**
-- Python
-- Java
-- SQL
+```python
+class SiddheshDate:
 
-**Data Science & Analytics**
-- Pandas
-- NumPy
-- Power BI
-- Matplotlib
-- Scikit-learn
+    def __init__(self):
+        self.name = "Siddhesh Date"
+        self.education = "TYBSC Data Science"
+        self.interests = [
+            "Data Science",
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Data Analytics"
+        ]
+        self.currently_learning = [
+            "Python", "Java", "SQL", "Power BI"
+        ]
 
-**Tools**
-- Git & GitHub
-- VS Code
-- Jupyter Notebook
-- MySQL
-
----
-
-### 🚀 Featured Projects
-
-- 📊 Netflix Data Analysis
-- 🤖 Customer Churn Prediction
-- 📈 E-commerce Sales Analysis
-- 🎓 Smart Attendance System
-- 🧠 Movie Recommendation System
-- 🔐 Fraud Detection System
+    def motto(self):
+        return "Learn • Build • Innovate"
+```
 
 ---
 
-### 📚 Currently Learning
+## 💻 TECH STACK
 
-- Machine Learning
-- Data Visualization
-- Advanced Python
-- Database Management
-- AI & Deep Learning
+<div align="center">
 
----
+### Programming Languages
 
-### 🎯 2027 Goals
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-- Build 10+ practical projects
-- Improve my Data Science skills
-- Learn advanced Machine Learning
-- Contribute to open-source projects
-- Develop real-world applications
+### Data Science & Analytics
 
----
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-### 💡 Interests
+### Tools
 
-- Data Science
-- Artificial Intelligence
-- Technology & Innovation
-- Problem Solving
-- Software Development
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
 
 ---
 
-### 🤝 Let's Connect
+## 🚀 FEATURED PROJECTS
 
-- GitHub: https://github.com/siddheshdate1503
+| Project | Description | Technology |
+|---|---|---|
+| Netflix Data Analysis | Content analysis | Python |
+| Customer Churn Prediction | Churn classification | ML |
+| E-commerce Sales Analysis | Sales insights | Python |
+| Smart Attendance System | Attendance tracking | Python |
+| Movie Recommendation | Recommendation system | ML |
 
 ---
 
-### ⚡ Fun Fact
+## 📊 GITHUB STATISTICS
 
-I believe every expert was once a beginner.
-Keep learning, keep building, and keep growing!
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=siddheshdate1503&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=siddheshdate1503&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=siddheshdate1503&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 🎯 2027 GOALS
+
+- [ ] Build 10+ real-world projects
+- [ ] Improve Python and SQL skills
+- [ ] Learn Machine Learning
+- [ ] Create professional dashboards
+- [ ] Contribute to open source
+- [ ] Become an industry-ready Data Scientist
+
+---
+
+## 💡 MY PHILOSOPHY
+
+<div align="center">
+
+### "Great things are done by a series of small things brought together."
+
+**LEARN. BUILD. EXPLORE. REPEAT.** 🚀
 
 ⭐ Thanks for visiting my profile!
+
+</div>
